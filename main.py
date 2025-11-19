@@ -7,7 +7,10 @@ import matplotlib.pyplot as plt
 # ===============================
 
 def main():
-
+    """
+    Main function that loads the dataset, cleans it, analyzes sales,
+    answers two business questions, and generates a monthly sales chart.
+    """
     # Show files in current directory
     print("Files in the current folder:")
     print(os.listdir("."))
@@ -108,3 +111,4 @@ def main():
 # Run the program
 if __name__ == "__main__":
     main()
+
